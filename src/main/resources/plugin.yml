@@ -1,0 +1,6 @@
+name: KrysztalPrzelamania
+version: 1.0.0
+main: pl.twojserwer.krysztal.KrysztalPlugin
+api-version: '26.2'
+depend: [WorldGuard]
+description: Katalizator Kowalski pozwalajacy przekroczyc limit zaklec na Spawnie.
